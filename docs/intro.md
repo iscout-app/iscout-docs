@@ -1,0 +1,13 @@
+---
+title: Visão geral do iScout
+description: Conheça o iScout e o que ele faz para apoiar a análise de desempenho no futebol.
+sidebar_label: Visão geral
+sidebar_position: 1
+---
+
+O iScout reúne dados de times e atletas de futebol. A aplicação permite cadastrar jogadores, registrar estatísticas de partidas e treinos e consultar a evolução dos atletas. A área de relatórios disponibiliza análises individuais e coletivas com exportação para PDF.
+
+O sistema foi desenvolvido na disciplina Projeto Integrador I do Bacharelado em Sistemas de Informação do IFAL. O código está organizado em dois repositórios públicos:
+
+- [proint-web](https://github.com/iscout-app/proint-web) contém a interface web.
+- [proint-api](https://github.com/iscout-app/proint-api) contém a API e o esquema do banco de dados.
