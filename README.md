@@ -4,7 +4,7 @@ Site Docusaurus da atividade Docs as Code do IFAL Campus Maceió. O iScout é co
 
 ## Rodar a documentação
 
-Com Node.js 20 ou superior e npm instalados, execute:
+Use Node.js 22 ou superior com npm para rodar a documentação. No Node.js 20, uma dependência do Docusaurus emite um aviso de compatibilidade.
 
 ```bash
 npm ci

@@ -14,7 +14,7 @@ Com o ambiente do [guia de instalação](./instalacao.mdx) em execução, abra [
 
 ## Cadastre um time e um jogador
 
-1. No menu **Times**, selecione **Criar Novo Time**. Preencha o nome e, se desejar, informe uma sigla, uma imagem e as cores do time.
+1. No menu **Times**, selecione **Criar Novo Time**. Informe o nome e uma sigla de 2 a 4 caracteres. Você também pode adicionar uma imagem e as cores do time.
 2. Confira se o time está selecionado no seletor do cabeçalho. Depois, abra **Jogadores** e escolha **Novo Jogador**.
 3. Preencha nome, data de nascimento, posição e número da camisa. Selecione **Cadastrar Jogador** e confira se o atleta aparece na lista.
 
@@ -28,6 +28,11 @@ Ao trocar de time, o iScout carrega os jogadores vinculados ao novo time. Se um 
 
 Em **Estatísticas**, escolha **Partida** como tipo de evento. Selecione um jogador do time ativo e informe a data, o horário, o adversário e os dados pedidos pelo formulário. Para testar em um banco vazio, cadastre também um segundo time para usar como adversário.
 
-Após salvar, consulte os registros em **Histórico**. Em **Relatórios**, selecione os atletas e o período para consultar ou exportar as informações em PDF.
+Após salvar, abra **Histórico**, selecione o jogador e escolha **Partidas** no filtro de tipo de evento.
+
+A área de **Relatórios** oferece os formatos individual e coletivo.
+
+- Na aba **Relatórios Individuais**, selecione um jogador para ver a prévia e clique em **Gerar Relatório Individual** para baixar o PDF.
+- Na aba **Relatórios Coletivos**, selecione pelo menos dois jogadores e clique em **Gerar Relatório Coletivo** para baixar o comparativo em PDF.
 
 Para conhecer o projeto e acessar seu código, volte à [visão geral](../intro.md).
