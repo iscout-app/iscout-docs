@@ -1,0 +1,72 @@
+---
+title: Instalação
+description: Configure o frontend, a API e o banco PostgreSQL do iScout no seu computador.
+sidebar_position: 1
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+Para rodar o iScout localmente, instale o [Git](https://git-scm.com/downloads), o [Bun](https://bun.sh/docs/installation) e o [Docker com Compose](https://docs.docker.com/compose/install/). Inicie o Docker antes de criar o banco.
+
+## Baixe o código
+
+Em uma pasta de trabalho, clone os dois repositórios:
+
+```bash title="Pasta de trabalho" {1,2}
+git clone https://github.com/iscout-app/proint-api.git
+git clone https://github.com/iscout-app/proint-web.git
+```
+
+## Suba a API e o PostgreSQL
+
+Abra um terminal na pasta `proint-api` e copie o arquivo de configuração.
+
+<Tabs groupId="sistema-operacional">
+<TabItem value="windows" label="Windows (PowerShell)" default>
+
+```powershell title="proint-api · PowerShell"
+Copy-Item .env.example .env
+```
+
+</TabItem>
+<TabItem value="linux" label="Linux (Bash)">
+
+```bash title="proint-api · Bash"
+cp .env.example .env
+```
+
+</TabItem>
+</Tabs>
+
+Os valores de exemplo da API apontam para o banco local descrito no Docker Compose. No mesmo terminal, instale as dependências, suba o banco, aplique o esquema e inicie a API:
+
+```bash title="proint-api" {3}
+bun install --frozen-lockfile
+docker compose -f docker-compose.dev.yml up -d --wait
+bun run db:push
+bun run dev
+```
+
+:::warning[Use um banco de desenvolvimento]
+Aplique o esquema em um banco local ou de teste. O comando opcional `bun run db:seed` limpa dados existentes antes de inserir os dados de demonstração.
+:::
+
+## Suba o frontend
+
+Mantenha a API em execução e abra outro terminal na pasta `proint-web`. Copie o `.env.example` seguindo as mesmas instruções da API. No novo `.env`, deixe `VITE_API_URL` vazio para que o proxy do Vite encaminhe as chamadas de `/api` à API local na porta `3000`.
+
+```bash title="proint-web"
+bun install --frozen-lockfile
+bun run dev
+```
+
+:::tip[Endereço da aplicação]
+Abra [localhost:5173](http://localhost:5173/) para acessar o iScout. Ao rodar este site de documentação na mesma máquina, use a porta `3001` para evitar conflito com a API.
+:::
+
+:::info[Encerre quando terminar]
+Use Ctrl+C nos terminais do frontend e da API. Na pasta `proint-api`, execute `docker compose -f docker-compose.dev.yml stop` para parar o banco.
+:::
+
+Com o iScout aberto, siga para os [primeiros passos](./primeiros-passos.md).
