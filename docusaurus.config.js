@@ -62,6 +62,7 @@ const config = {
             position: 'left',
           },
           {to: '/blog', label: 'Novidades', position: 'left'},
+          {to: '/sobre', label: 'Sobre', position: 'left'},
           {href: repositoryUrl, label: 'GitHub', position: 'right'},
         ],
       },

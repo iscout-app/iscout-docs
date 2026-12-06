@@ -5,11 +5,22 @@
   padding: clamp(3rem, 9vw, 7rem) 1.5rem;
 }
 
-.home h1 {
-  font-size: clamp(2.5rem, 7vw, 4.5rem);
+.hero {
+  margin-bottom: clamp(3rem, 7vw, 5rem);
 }
 
-.home p {
+.hero h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  color: var(--ifm-color-primary);
+}
+
+.hero p {
   max-width: 36rem;
   font-size: 1.2rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
