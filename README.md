@@ -1,3 +1,8 @@
+# Equipe
+
+* Eike Fabrício da Silva
+* João Henrique Barbosa Fernandes Alencar
+
 # Documentação do iScout
 
 Site Docusaurus da atividade Docs as Code do IFAL Campus Maceió. O iScout é composto pelo [frontend](https://github.com/iscout-app/proint-web) e pela [API](https://github.com/iscout-app/proint-api).
