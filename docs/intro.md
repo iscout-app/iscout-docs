@@ -11,6 +11,7 @@ O iScout reúne dados de times e atletas de futebol. A aplicação permite cadas
 
 - Para preparar o ambiente, siga o [guia de instalação](./guia-do-usuario/instalacao.mdx).
 - Com a aplicação aberta, veja os [primeiros passos](./guia-do-usuario/primeiros-passos.md) para criar uma conta, cadastrar um time e registrar um atleta.
+- Para entender como o sistema é construído, leia a [visão geral da arquitetura](./arquitetura/visao-geral.md) e o [modelo de dados](./arquitetura/modelo-de-dados.md).
 
 ## Código do projeto
 

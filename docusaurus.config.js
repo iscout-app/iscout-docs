@@ -22,6 +22,10 @@ const config = {
     defaultLocale: 'pt-BR',
     locales: ['pt-BR'],
   },
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
   presets: [
     [
       'classic',
@@ -66,7 +70,11 @@ const config = {
         links: [
           {
             title: 'Documentação',
-            items: [{label: 'Visão geral', to: '/docs/intro'}],
+            items: [
+              {label: 'Visão geral', to: '/docs/intro'},
+              {label: 'Guia do usuário', to: '/docs/guia-do-usuario'},
+              {label: 'Arquitetura', to: '/docs/arquitetura'},
+            ],
           },
           {
             title: 'Código do iScout',

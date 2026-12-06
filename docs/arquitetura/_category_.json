@@ -1,0 +1,9 @@
+{
+  "label": "Arquitetura",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/arquitetura",
+    "description": "Como o frontend, a API e o banco de dados do iScout se comunicam e como os dados são organizados."
+  }
+}
