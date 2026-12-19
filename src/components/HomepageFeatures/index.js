@@ -20,7 +20,7 @@ const FeatureList = [
     title: 'Relatórios em PDF',
     description:
       'Gere relatórios individuais ou compare dois ou mais jogadores em um relatório coletivo, pronto para baixar em PDF.',
-    link: '/docs/guia-do-usuario/primeiros-passos#registre-e-consulte-estatísticas',
+    link: '/docs/guia-do-usuario/relatorios',
   },
 ];
 

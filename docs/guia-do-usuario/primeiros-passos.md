@@ -30,9 +30,6 @@ Em **Estatísticas**, escolha **Partida** como tipo de evento. Selecione um joga
 
 Após salvar, abra **Histórico**, selecione o jogador e escolha **Partidas** no filtro de tipo de evento.
 
-A área de **Relatórios** oferece os formatos individual e coletivo.
-
-- Na aba **Relatórios Individuais**, selecione um jogador para ver a prévia e clique em **Gerar Relatório Individual** para baixar o PDF.
-- Na aba **Relatórios Coletivos**, selecione pelo menos dois jogadores e clique em **Gerar Relatório Coletivo** para baixar o comparativo em PDF.
+Depois de registrar as partidas, veja como gerar [relatórios de desempenho](./relatorios.md) individuais e coletivos em PDF.
 
 Para conhecer o projeto e acessar seu código, volte à [visão geral](../intro.md).
