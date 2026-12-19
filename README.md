@@ -7,6 +7,9 @@
 
 Site Docusaurus da atividade Docs as Code do IFAL Campus Maceió. O iScout é composto pelo [frontend](https://github.com/iscout-app/proint-web) e pela [API](https://github.com/iscout-app/proint-api).
 
+- [Site da documentação no GitHub Pages](https://iscout-app.github.io/iscout-docs/)
+- [Repositório da documentação](https://github.com/iscout-app/iscout-docs)
+
 ## Rodar a documentação
 
 Use Node.js 22 ou superior com npm para rodar a documentação. No Node.js 20, uma dependência do Docusaurus emite um aviso de compatibilidade.
@@ -23,6 +26,10 @@ Para validar o build de produção:
 ```bash
 npm run build
 ```
+
+## Publicação
+
+A fonte de publicação é **GitHub Actions**, conforme a [configuração do repositório](https://github.com/iscout-app/iscout-docs/settings/pages). A cada push na `main`, o workflow instala as dependências com `npm ci`, gera o site com `npm run build` e publica o conteúdo de `build/`. A execução pode ser acompanhada na [aba Actions](https://github.com/iscout-app/iscout-docs/actions).
 
 ## Estrutura
 
